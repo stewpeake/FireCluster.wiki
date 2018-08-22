@@ -15,7 +15,7 @@ The design and construction borrows heavily from the inspiration at climbers.net
 
 ## The details...
 See the pages below for more details on this project
-1. [[Hardware design and construction|hardware_design]]
+1. [[Hardware design and construction|Fire Cluster hardware design]]
 2. [[Base software platform|software_platform]]
 3. [[Container management|software_containers]]
 4. IoT Protocol Emulators
